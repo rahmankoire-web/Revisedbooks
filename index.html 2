@@ -1,8 +1,0 @@
-<div class="card">
-  <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600" alt="Book">
-  <h3>FILL TITLE HERE - e.g. Astrophysics Assignment</h3>
-  <p>FILL DESCRIPTION HERE</p>
-  <div class="price">UGX FILL PRICE</div>
-  <a href="Astrophysics-Assignment.pdf" download class="btn">📥 Download</a><br><br>
-  <a href="https://wa.me/256700000000?text=I%20want%20this%20book" style="color:#0a7a42;font-weight:700">Buy on WhatsApp →</a>
-</div>
